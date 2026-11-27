@@ -1,0 +1,149 @@
+{
+  "profile": {
+    "name": "Umer",
+    "title": "Video Editor",
+    "intro": "Retention-focused editor for long-form YouTube, Reels and Shorts.",
+    "summary": "Retention-focused Video Editor with over 10 years of hands-on editing experience, starting at age 11. Experienced in long-form YouTube editing, short-form content, visual storytelling, pacing, and script localization.",
+    "email": "",
+    "social": [
+      { "label": "Instagram @uumerrr._", "url": "https://www.instagram.com/uumerrr._/" }
+    ]
+  },
+  "cv": null,
+  "oltre": {
+    "title": "Oltre Il Logo",
+    "subtitle": "Italian YouTube channel",
+    "role": "Lead Video Editor & Script Localization Specialist",
+    "period": "June 2026 – November 2026",
+    "channelUrl": "https://www.youtube.com/@OltreIlLogo",
+    "stats": [
+      { "display": "2,050,815+", "label": "Total channel views" },
+      { "display": "34", "label": "Long-form videos edited" },
+      { "display": "4.68K", "label": "Subscribers" },
+      { "display": "~5 months", "label": "Time to reach these results" }
+    ],
+    "reportedViews": "Videos I worked on with reported views of 340K, 205K, 186K, 143K and 139K.",
+    "videos": [
+      { "id": "1RSVYBYWekY", "url": "https://youtu.be/1RSVYBYWekY", "views": "340K views", "note": "19-minute video" },
+      { "id": "hZsoSxW_gbM", "url": "https://youtu.be/hZsoSxW_gbM" },
+      { "id": "-KDJtNUJTVw", "url": "https://youtu.be/-KDJtNUJTVw" }
+    ],
+    "contribution": [
+      "Long-form video editing and pacing",
+      "Visual storytelling, B-roll and hooks",
+      "Italian-to-English script localization (34 scripts)",
+      "Steady workflow of roughly 1–2 videos per week"
+    ],
+    "disclaimer": "Channel results reflect the whole channel and its content. My contribution was editing, pacing and script localization."
+  },
+  "caseStudy": {
+    "eyebrow": "Client Project · Fiverr",
+    "title": "RAG Chatbot Promotional Video",
+    "client": "Fiverr Client",
+    "project": "RAG Chatbot Promotional Video",
+    "summary": "A promotional video for a client who sells RAG chatbot solutions, explaining why businesses should use them.",
+    "brief": "The client wanted an informative, persuasive video that explains the business problems RAG chatbots can solve, their key benefits, and why companies should consider using them. It was designed to educate potential customers while helping the client communicate the value of their product and attract business interest.",
+    "contribution": [
+      "Promotional video editing",
+      "Explaining a technical product in plain language",
+      "Structuring information so it builds a clear argument",
+      "Communicating business value to potential customers"
+    ],
+    "highlights": [
+      "Starts from the problem businesses face",
+      "Moves to the benefits of RAG chatbots",
+      "Ends on why companies should consider adopting them"
+    ],
+    "src": "/videos/rag-chatbot-promo.mp4",
+    "poster": "/posters/rag-chatbot-promo.jpg"
+  },
+  "reels": [
+    {
+      "id": "rag-chatbot-promo",
+      "title": "RAG Chatbot Promotional Video",
+      "client": "Fiverr Client",
+      "description": "Promotional video explaining the business problems RAG chatbots solve and why companies should use them.",
+      "role": "Promotional video editing and information structuring",
+      "techniques": [],
+      "software": [],
+      "date": "",
+      "src": "/videos/rag-chatbot-promo.mp4",
+      "preview": "/videos/rag-chatbot-promo-preview.mp4",
+      "poster": "/posters/rag-chatbot-promo.jpg"
+    },
+    {
+      "id": "reel-02",
+      "title": "Street Food Reel 01",
+      "client": "",
+      "description": "",
+      "role": "Video editing",
+      "techniques": [],
+      "software": [],
+      "date": "",
+      "src": "/videos/reel-02.mp4",
+      "preview": "/videos/reel-02-preview.mp4",
+      "poster": "/posters/reel-02.jpg"
+    },
+    {
+      "id": "reel-03",
+      "title": "Street Food Reel 02",
+      "client": "",
+      "description": "",
+      "role": "Video editing",
+      "techniques": [],
+      "software": [],
+      "date": "",
+      "src": "/videos/reel-03.mp4",
+      "preview": "/videos/reel-03-preview.mp4",
+      "poster": "/posters/reel-03.jpg"
+    }
+  ],
+  "about": [
+    "I started editing at age 11 and have spent over ten years learning what keeps people watching. I work on long-form YouTube videos, Reels and Shorts, with a focus on pacing, hooks and clear visual storytelling.",
+    "Most recently I edited and paced 34 long-form videos for the Italian YouTube channel Oltre Il Logo and localized their Italian scripts into English."
+  ],
+  "experience": [
+    {
+      "role": "Lead Video Editor & Script Localization Specialist",
+      "org": "Oltre Il Logo — Italian YouTube Channel",
+      "period": "June 2026 – November 2026",
+      "bullets": [
+        "Edited and paced 34 long-form videos, approximately 15–20 minutes each.",
+        "Contributed to a channel that reached over 2 million views and 4.68K subscribers in approximately 5 months.",
+        "Worked on videos with reported view counts of 340K, 205K, 186K, 143K, and 139K.",
+        "Adapted and localized 34 Italian scripts into English.",
+        "Helped maintain a consistent production workflow of approximately 1–2 videos per week."
+      ]
+    },
+    {
+      "role": "Freelance Video Editor & Content Creator",
+      "org": "Independent — @uumerrr._",
+      "period": "2015 – Present",
+      "bullets": [
+        "Edited hundreds of long-form videos and short-form social media assets.",
+        "Worked with Adobe Premiere Pro, CapCut, Canva, and AI-assisted editing workflows."
+      ]
+    }
+  ],
+  "expertise": [
+    "Long-form YouTube editing",
+    "Reels and Shorts",
+    "Pacing and retention",
+    "Visual hooks",
+    "B-roll",
+    "Storytelling",
+    "Color correction",
+    "Sound design",
+    "AI voice integration",
+    "Script localization",
+    "Content editing"
+  ],
+  "software": ["Adobe Premiere Pro", "CapCut", "Canva", "AI-assisted editing workflows"],
+  "education": [
+    {
+      "degree": "Bachelor of Science in Artificial Intelligence",
+      "school": "NUML Multan",
+      "note": "Expected graduation: 2029"
+    }
+  ]
+}
